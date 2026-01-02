@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "../../../packages/ui/src/base.css";
+
+@theme {
+  --font-sans: "Inter", "Outfit", system-ui, sans-serif;
+  --color-primary: #0071E3;
+}

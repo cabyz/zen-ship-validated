@@ -1,0 +1,76 @@
+
+> typecheck
+> react-router typegen && tsc
+
+[tsconfig-paths] An error occurred while parsing "/Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json". See below for details. To disable this message, set the `ignoreConfigErrors` option to true.
+TSConfckParseError: failed to resolve "extends":"expo/tsconfig.base" in /Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json
+    at resolveExtends (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:262:8)
+    at parseExtends (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:197:24)
+    ... 5 lines matching cause stack trace ...
+    at hasReactRouterRscPlugin (/Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/@react-router+dev@7.9.6_@react-router+serve@7.9.6_react-router@7.9.6_react-dom@19.2.0_r_c393edb35d27cc70d5c827f604aac1e4/node_modules/@react-router/dev/dist/cli/index.js:1341:22)
+    at typegen (/Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/@react-router+dev@7.9.6_@react-router+serve@7.9.6_react-router@7.9.6_react-dom@19.2.0_r_c393edb35d27cc70d5c827f604aac1e4/node_modules/@react-router/dev/dist/cli/index.js:2381:15)
+    at run2 (/Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/@react-router+dev@7.9.6_@react-router+serve@7.9.6_react-router@7.9.6_react-dom@19.2.0_r_c393edb35d27cc70d5c827f604aac1e4/node_modules/@react-router/dev/dist/cli/index.js:2564:7) {
+  code: 'EXTENDS_RESOLVE',
+  cause: Error: Cannot find module 'expo/tsconfig.base/tsconfig.json'
+  Require stack:
+  - /Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1405:15)
+      at require.resolve (node:internal/modules/helpers:145:19)
+      at resolveExtends (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:256:15)
+      at parseExtends (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:197:24)
+      at Module.parse (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:54:23)
+      at async Promise.all (index 2)
+      at configResolved (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/vite-tsconfig-paths@5.1.4_typescript@5.9.3_vite@6.4.1_@types+node@20.19.25_jiti@2.6.1_lightningcss@1.30.2_/node_modules/vite-tsconfig-paths/src/index.ts:106:9)
+      at async Promise.all (index 1)
+      at Module.resolveConfig (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/vite@6.4.1_@types+node@20.19.25_jiti@2.6.1_lightningcss@1.30.2/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:49120:3)
+      at hasReactRouterRscPlugin (/Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/@react-router+dev@7.9.6_@react-router+serve@7.9.6_react-router@7.9.6_react-dom@19.2.0_r_c393edb35d27cc70d5c827f604aac1e4/node_modules/@react-router/dev/dist/cli/index.js:1341:22) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [
+      '/Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json'
+    ]
+  },
+  tsconfigFile: '/Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json'
+}
+[tsconfig-paths] An error occurred while parsing "/Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json". See below for details. To disable this message, set the `ignoreConfigErrors` option to true. (x2)
+TSConfckParseError: failed to resolve "extends":"expo/tsconfig.base" in /Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json
+    at resolveExtends (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:262:8)
+    at parseExtends (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:197:24)
+    ... 5 lines matching cause stack trace ...
+    at _createServer (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/vite@6.4.1_@types+node@20.19.25_jiti@2.6.1_lightningcss@1.30.2/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:38349:66)
+    at configResolved (/Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/@react-router+dev@7.9.6_@react-router+serve@7.9.6_react-router@7.9.6_react-dom@19.2.0_r_c393edb35d27cc70d5c827f604aac1e4/node_modules/@react-router/dev/dist/vite.js:3366:29)
+    at async Promise.all (index 2) {
+  code: 'EXTENDS_RESOLVE',
+  cause: Error: Cannot find module 'expo/tsconfig.base/tsconfig.json'
+  Require stack:
+  - /Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1405:15)
+      at require.resolve (node:internal/modules/helpers:145:19)
+      at resolveExtends (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:256:15)
+      at parseExtends (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:197:24)
+      at Module.parse (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/tsconfck@3.1.6_typescript@5.9.3/node_modules/tsconfck/src/parse.js:54:23)
+      at async Promise.all (index 2)
+      at configResolved (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/vite-tsconfig-paths@5.1.4_typescript@5.9.3_vite@6.4.1_@types+node@20.19.25_jiti@2.6.1_lightningcss@1.30.2_/node_modules/vite-tsconfig-paths/src/index.ts:106:9)
+      at async Promise.all (index 1)
+      at resolveConfig (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/vite@6.4.1_@types+node@20.19.25_jiti@2.6.1_lightningcss@1.30.2/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:49120:3)
+      at _createServer (file:///Users/castillo/CascadeProjects/contentsaas/clonar/node_modules/.pnpm/vite@6.4.1_@types+node@20.19.25_jiti@2.6.1_lightningcss@1.30.2/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:38349:66) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [
+      '/Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json'
+    ]
+  },
+  tsconfigFile: '/Users/castillo/CascadeProjects/contentsaas/clonar/mobile/tsconfig.json'
+}
+convex/ai.ts:639:1 - error TS1005: '}' expected.
+
+639 
+    
+
+  convex/ai.ts:400:72
+    400 function getSystemPrompt(agentType: string, profileData?: any): string {
+                                                                               ~
+    The parser expected to find a '}' to match the '{' token here.
+
+
+Found 1 error in convex/ai.ts:639
+
+ ELIFECYCLE  Command failed with exit code 2.

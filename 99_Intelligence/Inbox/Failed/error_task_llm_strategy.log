@@ -1,0 +1,2 @@
+Error in generating model output:
+litellm.BadRequestError: OpenrouterException - This endpoint's maximum context length is 64000 tokens. However, you requested about 71626 tokens (63434 of text input, 8192 in the output). Please reduce the length of either one, or use the "middle-out" transform to compress your prompt automatically.

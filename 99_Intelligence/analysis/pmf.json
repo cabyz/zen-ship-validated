@@ -1,0 +1,424 @@
+{
+  "product_market_fit_analysis": {
+    "meta": {
+      "product": "Clonar.ai",
+      "analysis_date": "2025-12-07",
+      "competitive_set": ["Jasper AI", "Copy.ai", "Writesonic", "Frase", "Surfer SEO", "Descript", "Runway ML", "Pictory", "Synthesia"],
+      "analysis_framework": "Jobs-to-be-Done + User Archetype Journey Mapping"
+    },
+
+    "user_archetypes": {
+      "solo_creator": {
+        "profile": {
+          "title": "The YouTuber / Content Creator",
+          "pain_level": 9,
+          "tech_savviness": "medium",
+          "budget": "$50-200/mo",
+          "tools_currently_using": ["Canva", "CapCut", "ChatGPT free", "Notion"],
+          "primary_job": "Produce 3-5 videos/week with titles, thumbnails, scripts, descriptions"
+        },
+        "journey": {
+          "discovery": {
+            "trigger": "Frustrated with context-switching between 6 tools",
+            "expectation": "One place to ideate → script → thumbnail → publish"
+          },
+          "onboarding": {
+            "first_impression": "Canvas UI is unique but unfamiliar",
+            "confusion_points": [
+              "What is a 'node'? Why is this a flowchart?",
+              "Where do I start? No clear 'Create Video' CTA",
+              "Agent terminology feels enterprise-y, not creator-friendly"
+            ],
+            "delight_moments": [
+              "Video transcription auto-populates context",
+              "Thumbnail variations are instant",
+              "AI understands my channel's voice after profile setup"
+            ],
+            "drop_off_risk": "HIGH at minute 2-5 if no guided template"
+          },
+          "activation": {
+            "aha_moment": "First time seeing 3 thumbnail options + matching titles generated together",
+            "time_to_value": "Needs to be <5 minutes",
+            "current_estimated_ttv": "15-20 minutes (too long)"
+          },
+          "retention": {
+            "weekly_use_case": "Pre-produce next week's content in one session",
+            "churn_risk_factors": [
+              "If AI quality doesn't match ChatGPT-4 expectations",
+              "If export to YouTube isn't seamless",
+              "If they can't see ROI in views/engagement"
+            ]
+          }
+        },
+        "incoherences_found": [
+          {
+            "location": "Canvas → Agent Nodes",
+            "issue": "Why do I need to 'connect' a transcription to a copywriter? Just give me the output.",
+            "severity": "high",
+            "fix": "Introduce 'Workflow Templates' that pre-wire common flows"
+          },
+          {
+            "location": "Content Sheet V3 → AI Actions",
+            "issue": "'Fix Grammar' badge shows '3' but I don't know what those 3 errors are",
+            "severity": "medium",
+            "fix": "Inline highlight errors in preview mode"
+          },
+          {
+            "location": "Toolbar → Status Dropdown",
+            "issue": "Draft/Review/Approved/Published workflow is overkill for solo creator",
+            "severity": "low",
+            "fix": "Hide for solo plans, show for team plans"
+          }
+        ],
+        "competitive_comparison": {
+          "vs_jasper": {
+            "jasper_advantage": "Templates library, brand voice training, Chrome extension",
+            "clonar_advantage": "Visual workflow, video-native, multi-modal in one place",
+            "verdict": "Clonar wins if creator makes video content; Jasper wins for blog-only"
+          },
+          "vs_descript": {
+            "descript_advantage": "Actual video editor, screen recording, podcasting",
+            "clonar_advantage": "AI-first content strategy, not just editing",
+            "verdict": "Different jobs - Descript is post-production, Clonar is pre-production"
+          }
+        }
+      },
+
+      "marketing_manager": {
+        "profile": {
+          "title": "The Brand Marketing Manager",
+          "pain_level": 7,
+          "tech_savviness": "medium-high",
+          "budget": "$500-2000/mo (company card)",
+          "tools_currently_using": ["Jasper", "Figma", "Asana", "HubSpot", "Canva Enterprise"],
+          "primary_job": "Maintain brand consistency across 50+ content pieces/month"
+        },
+        "journey": {
+          "discovery": {
+            "trigger": "Team is using 3 different AI tools with no brand consistency",
+            "expectation": "Centralized AI content hub with brand guardrails"
+          },
+          "onboarding": {
+            "first_impression": "Looks powerful but where's my team?",
+            "confusion_points": [
+              "Workspace switching feels buggy",
+              "Can't see what my team members are working on",
+              "No approval workflow visible",
+              "Where are the brand guidelines stored?"
+            ],
+            "delight_moments": [
+              "Canvas shows the content pipeline visually",
+              "AI maintains tone across different content types",
+              "Variant comparison is genuinely useful"
+            ],
+            "drop_off_risk": "MEDIUM - will trial but needs team features"
+          },
+          "activation": {
+            "aha_moment": "Seeing entire campaign visualized as connected nodes",
+            "time_to_value": "1-2 hours (acceptable for enterprise eval)",
+            "current_estimated_ttv": "2-4 hours"
+          },
+          "retention": {
+            "weekly_use_case": "Campaign planning sessions, content calendar population",
+            "churn_risk_factors": [
+              "No integrations with existing stack (HubSpot, Asana)",
+              "Can't enforce brand guidelines at AI level",
+              "No analytics on content performance"
+            ]
+          }
+        },
+        "incoherences_found": [
+          {
+            "location": "Workspaces",
+            "issue": "Created workspace but can't invite team members",
+            "severity": "critical",
+            "fix": "Team invites + roles (Admin/Editor/Viewer)"
+          },
+          {
+            "location": "Content Sheet → Comments Tab",
+            "issue": "Shows 'No comments yet' but no way to add comments",
+            "severity": "high",
+            "fix": "Implement @mentions and threaded comments"
+          },
+          {
+            "location": "Dashboard",
+            "issue": "No overview of all content across workspaces",
+            "severity": "medium",
+            "fix": "Content library view with filters"
+          }
+        ],
+        "competitive_comparison": {
+          "vs_jasper": {
+            "jasper_advantage": "Brand voice training, team seats, enterprise SSO, integrations",
+            "clonar_advantage": "Visual workflow beats Jasper's document-centric approach",
+            "verdict": "Jasper wins today; Clonar can win with team features"
+          },
+          "vs_copyai": {
+            "copyai_advantage": "Workflows automation, Zapier-like triggers",
+            "clonar_advantage": "Multi-modal (images, video) vs text-only",
+            "verdict": "Different positioning - Copy.ai is automation, Clonar is creation"
+          }
+        }
+      },
+
+      "agency_creative_director": {
+        "profile": {
+          "title": "The Agency Creative Director",
+          "pain_level": 8,
+          "tech_savviness": "high",
+          "budget": "$2000-10000/mo",
+          "tools_currently_using": ["Adobe Creative Cloud", "Figma", "Monday.com", "Slack", "Custom tools"],
+          "primary_job": "Deliver 10+ client campaigns/month with unique creative for each"
+        },
+        "journey": {
+          "discovery": {
+            "trigger": "Need to scale creative output without scaling headcount",
+            "expectation": "White-label AI creative partner"
+          },
+          "onboarding": {
+            "first_impression": "Finally, someone who understands creative workflows",
+            "confusion_points": [
+              "Can't create client-specific workspaces easily",
+              "No way to save and reuse workflow templates",
+              "Export formats limited",
+              "No client-facing view/approval portal"
+            ],
+            "delight_moments": [
+              "Canvas is actually how we think about campaigns",
+              "Multi-variant generation saves hours",
+              "Transcription quality is production-ready"
+            ],
+            "drop_off_risk": "LOW if enterprise features exist, HIGH otherwise"
+          },
+          "activation": {
+            "aha_moment": "Building a reusable campaign template once, using it for 10 clients",
+            "time_to_value": "4-8 hours (acceptable)",
+            "current_estimated_ttv": "N/A - template feature doesn't exist"
+          },
+          "retention": {
+            "weekly_use_case": "Client kickoffs, creative concepting, asset generation",
+            "churn_risk_factors": [
+              "Can't white-label for client presentations",
+              "No API for custom integrations",
+              "Pricing doesn't scale with client count"
+            ]
+          }
+        },
+        "incoherences_found": [
+          {
+            "location": "Entire Product",
+            "issue": "No concept of 'Projects' or 'Clients' - just flat workspaces",
+            "severity": "critical",
+            "fix": "Hierarchical: Organization → Clients → Projects → Canvases"
+          },
+          {
+            "location": "Canvas",
+            "issue": "Can't duplicate/template a canvas for reuse",
+            "severity": "critical",
+            "fix": "Save as Template, Duplicate Canvas features"
+          },
+          {
+            "location": "Export",
+            "issue": "No bulk export, no brand kit application",
+            "severity": "high",
+            "fix": "Export all variants as ZIP, apply brand colors/fonts"
+          }
+        ],
+        "competitive_comparison": {
+          "vs_runway_ml": {
+            "runway_advantage": "Cutting-edge video AI (Gen-2), motion brush, inpainting",
+            "clonar_advantage": "End-to-end content workflow vs single-feature tool",
+            "verdict": "Complementary - agencies use both"
+          },
+          "vs_synthesia": {
+            "synthesia_advantage": "AI avatars, enterprise video at scale",
+            "clonar_advantage": "Broader content types, creative workflow",
+            "verdict": "Synthesia for training videos, Clonar for marketing content"
+          }
+        }
+      },
+
+      "smb_owner": {
+        "profile": {
+          "title": "The Small Business Owner",
+          "pain_level": 6,
+          "tech_savviness": "low",
+          "budget": "$20-100/mo",
+          "tools_currently_using": ["Canva free", "ChatGPT free", "Meta Business Suite"],
+          "primary_job": "Post something on social media to stay relevant"
+        },
+        "journey": {
+          "discovery": {
+            "trigger": "Heard AI can help with marketing",
+            "expectation": "Magic button that creates posts"
+          },
+          "onboarding": {
+            "first_impression": "This looks complicated, where's the simple mode?",
+            "confusion_points": [
+              "Immediately overwhelmed by canvas interface",
+              "Don't understand node/agent paradigm",
+              "Too many options, no guidance",
+              "Pricing page shows 'credits' - what does that mean?"
+            ],
+            "delight_moments": [
+              "If they find a template that works",
+              "Voice-to-post could be killer feature"
+            ],
+            "drop_off_risk": "VERY HIGH - will bounce in <60 seconds"
+          },
+          "activation": {
+            "aha_moment": "Never reaches it with current UX",
+            "time_to_value": "Needs to be <2 minutes",
+            "current_estimated_ttv": "Never - churns before"
+          },
+          "retention": {
+            "weekly_use_case": "Quick social posts, maybe email newsletter",
+            "churn_risk_factors": [
+              "Everything"
+            ]
+          }
+        },
+        "incoherences_found": [
+          {
+            "location": "Entire Onboarding",
+            "issue": "No 'Simple Mode' or guided wizard",
+            "severity": "critical",
+            "fix": "Add 'Quick Create' flow that bypasses canvas entirely"
+          },
+          {
+            "location": "Pricing",
+            "issue": "Credit-based pricing is confusing",
+            "severity": "high",
+            "fix": "Show 'X posts/month' instead of credits"
+          }
+        ],
+        "competitive_comparison": {
+          "vs_canva_magic_write": {
+            "canva_advantage": "Already in their workflow, dead simple, free tier",
+            "clonar_advantage": "More powerful AI, multi-modal",
+            "verdict": "Canva wins for SMB - Clonar is overbuilt for this segment"
+          }
+        },
+        "recommendation": "DO NOT target this segment initially - focus on Creators and Marketing Managers"
+      }
+    },
+
+    "cross_archetype_issues": {
+      "ux_incoherences": [
+        {
+          "id": "UX-001",
+          "issue": "No clear entry point - Dashboard doesn't guide to action",
+          "affected_archetypes": ["all"],
+          "current_state": "Hero section with search bar, no clear CTA",
+          "recommended_state": "Segmented entry: 'Quick Create' vs 'Open Canvas' vs 'Browse Templates'"
+        },
+        {
+          "id": "UX-002",
+          "issue": "Canvas paradigm requires explanation",
+          "affected_archetypes": ["solo_creator", "smb_owner"],
+          "current_state": "Drops user into blank canvas",
+          "recommended_state": "Interactive tutorial or pre-populated example canvas"
+        },
+        {
+          "id": "UX-003",
+          "issue": "AI actions hidden in sidebar tab",
+          "affected_archetypes": ["all"],
+          "current_state": "Must click AI tab to see actions",
+          "recommended_state": "Floating AI assistant or inline suggestions"
+        },
+        {
+          "id": "UX-004",
+          "issue": "Variant navigation is good but image preview is weak",
+          "affected_archetypes": ["solo_creator", "agency_creative_director"],
+          "current_state": "Stories-style dots but image doesn't fill stage",
+          "recommended_state": "Full-bleed image with zoom/pan, lightbox mode"
+        },
+        {
+          "id": "UX-005",
+          "issue": "No global search across content",
+          "affected_archetypes": ["marketing_manager", "agency_creative_director"],
+          "current_state": "Search bar exists but doesn't search content",
+          "recommended_state": "Semantic search: 'find all thumbnails about product launch'"
+        }
+      ],
+
+      "feature_gaps": [
+        {
+          "feature": "Templates Library",
+          "priority": "P0",
+          "reason": "Every competitor has this, reduces time-to-value by 80%",
+          "effort": "Medium"
+        },
+        {
+          "feature": "Team Collaboration",
+          "priority": "P0",
+          "reason": "Blocks enterprise adoption entirely",
+          "effort": "High"
+        },
+        {
+          "feature": "Integrations (YouTube, HubSpot, Notion)",
+          "priority": "P1",
+          "reason": "Creators need publish flow, marketers need CRM sync",
+          "effort": "Medium"
+        },
+        {
+          "feature": "Analytics Dashboard",
+          "priority": "P1",
+          "reason": "Can't prove ROI without performance data",
+          "effort": "Medium"
+        },
+        {
+          "feature": "API Access",
+          "priority": "P2",
+          "reason": "Enterprise/Agency requirement",
+          "effort": "Medium"
+        },
+        {
+          "feature": "Mobile App",
+          "priority": "P2",
+          "reason": "Creators want to capture ideas on-the-go",
+          "effort": "High (in progress)"
+        }
+      ]
+    },
+
+    "competitive_positioning_matrix": {
+      "dimensions": {
+        "x_axis": "Ease of Use (Simple → Complex)",
+        "y_axis": "Content Scope (Text-only → Multi-modal)"
+      },
+      "players": {
+        "canva_magic": { "x": 1, "y": 3, "notes": "Dead simple, design-first" },
+        "chatgpt": { "x": 2, "y": 2, "notes": "Conversational, text-heavy" },
+        "jasper": { "x": 3, "y": 2, "notes": "Marketing-focused, templates" },
+        "copy_ai": { "x": 3, "y": 1, "notes": "Workflow automation" },
+        "writesonic": { "x": 3, "y": 2, "notes": "SEO-focused" },
+        "descript": { "x": 4, "y": 4, "notes": "Video editing, not creation" },
+        "runway_ml": { "x": 5, "y": 5, "notes": "Cutting-edge, pro-only" },
+        "clonar_current": { "x": 4, "y": 4, "notes": "Powerful but complex" },
+        "clonar_target": { "x": 3, "y": 5, "notes": "Multi-modal made accessible" }
+      },
+      "white_space_opportunity": "No one owns 'Easy Multi-modal Content Creation' - that's Clonar's lane"
+    },
+
+    "product_market_fit_score": {
+      "current_state": {
+        "score": 3.5,
+        "out_of": 10,
+        "reasoning": [
+          "Core technology is strong (transcription, generation, canvas)",
+          "UX is too complex for mainstream adoption",
+          "Missing table-stakes features (templates, team)",
+          "No clear ICP focus - trying to serve everyone"
+        ]
+      },
+      "path_to_pmf": {
+        "phase_1": {
+          "timeline": "0-30 days",
+          "focus": "Creator Activation",
+          "actions": [
+            "Launch 10 workflow templates (YouTube, TikTok, Podcast)",
+            "Add 'Quick Create' bypass flow",
+            "Onboarding wizard with use-case selection"
+          ],
+          "target_metric": "Day-1 retention from 20% → 50

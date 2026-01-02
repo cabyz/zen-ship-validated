@@ -1,0 +1,11 @@
+{
+  "project_context": {
+    "name": "zen-test",
+    "type": "MONOREPO",
+    "stack": "ZEN_TEMPLATE_V2"
+  },
+  "active_mission": {
+    "goal": "VALIDATE_ZEN_CLI_INTEGRATION",
+    "status": "IN_PROGRESS"
+  }
+}

@@ -1,0 +1,27 @@
+{
+    "name": "zen-test",
+    "resource_uuid": "s0c0c8s8w0okws408ok8c0os",
+    "repository": "https://github.com/cabyz/zen-test",
+    "base_directory": "/",
+    "deployment": {
+        "type": "cancel-on-build",
+        "preset": "node",
+        "framework": "react-router",
+        "branch": "master"
+    },
+    "build": {
+        "pack": "docker_compose",
+        "docker_compose_location": "/docker-compose.yml"
+    },
+    "port": 3000,
+    "health_check_enabled": false,
+    "env": {
+        "NODE_ENV": "production",
+        "NIXPACKS_NODE_VERSION": "20",
+        "VITE_CONVEX_URL": "https://dummy.convex.cloud",
+        "VITE_CLERK_PUBLISHABLE_KEY": "pk_test_dummy",
+        "CONVEX_URL": "https://dummy.convex.cloud",
+        "CLERK_PUBLISHABLE_KEY": "pk_test_dummy",
+        "CACHE_BUSTER": "5"
+    }
+}

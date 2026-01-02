@@ -1,0 +1,326 @@
+null
+null
+null
+null
+null
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+
+
+Clerk - DEPRECATION WARNING: `@clerk/react-router/ssr.server` has been deprecated and will be removed in the next major version.
+
+Import from `@clerk/react-router/server` instead.
+
+Before:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/ssr.server';
+
+After:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/server';
+
+
+file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321
+      throw new Error(
+            ^
+Error: No address provided to ConvexReactClient.
+If trying to deploy to production, make sure to follow all the instructions found at https://docs.convex.dev/production/hosting/
+If running locally, make sure to run `convex dev` and ensure the .env.local file is populated.
+    at new ConvexReactClient (file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321:13)
+    at file:///app/apps/app/build/server/index.js:73:16
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at run (/app/node_modules/.pnpm/@react-router+serve@7.11.0_react-router@7.11.0_react-dom@19.2.3_react@19.2.3__react@19.2.3__typescript@5.9.3/node_modules/@react-router/serve/dist/cli.js:86:21)
+/app/apps/app:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  app@ start: `react-router-serve ./build/server/index.js --filter app`
+Exit status 1
+ ELIFECYCLE  Command failed with exit code 1.
+
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+
+
+Clerk - DEPRECATION WARNING: `@clerk/react-router/ssr.server` has been deprecated and will be removed in the next major version.
+
+Import from `@clerk/react-router/server` instead.
+
+Before:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/ssr.server';
+
+After:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/server';
+
+
+file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321
+      throw new Error(
+            ^
+Error: No address provided to ConvexReactClient.
+If trying to deploy to production, make sure to follow all the instructions found at https://docs.convex.dev/production/hosting/
+If running locally, make sure to run `convex dev` and ensure the .env.local file is populated.
+    at new ConvexReactClient (file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321:13)
+    at file:///app/apps/app/build/server/index.js:73:16
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at run (/app/node_modules/.pnpm/@react-router+serve@7.11.0_react-router@7.11.0_react-dom@19.2.3_react@19.2.3__react@19.2.3__typescript@5.9.3/node_modules/@react-router/serve/dist/cli.js:86:21)
+/app/apps/app:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  app@ start: `react-router-serve ./build/server/index.js --filter app`
+Exit status 1
+ ELIFECYCLE  Command failed with exit code 1.
+
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+
+
+Clerk - DEPRECATION WARNING: `@clerk/react-router/ssr.server` has been deprecated and will be removed in the next major version.
+
+Import from `@clerk/react-router/server` instead.
+
+Before:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/ssr.server';
+
+After:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/server';
+
+
+file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321
+      throw new Error(
+            ^
+Error: No address provided to ConvexReactClient.
+If trying to deploy to production, make sure to follow all the instructions found at https://docs.convex.dev/production/hosting/
+If running locally, make sure to run `convex dev` and ensure the .env.local file is populated.
+    at new ConvexReactClient (file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321:13)
+    at file:///app/apps/app/build/server/index.js:73:16
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at run (/app/node_modules/.pnpm/@react-router+serve@7.11.0_react-router@7.11.0_react-dom@19.2.3_react@19.2.3__react@19.2.3__typescript@5.9.3/node_modules/@react-router/serve/dist/cli.js:86:21)
+/app/apps/app:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  app@ start: `react-router-serve ./build/server/index.js --filter app`
+Exit status 1
+ ELIFECYCLE  Command failed with exit code 1.
+
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+Before:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/ssr.server';
+
+After:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/server';
+
+
+file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321
+      throw new Error(
+            ^
+Error: No address provided to ConvexReactClient.
+If trying to deploy to production, make sure to follow all the instructions found at https://docs.convex.dev/production/hosting/
+If running locally, make sure to run `convex dev` and ensure the .env.local file is populated.
+    at new ConvexReactClient (file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321:13)
+    at file:///app/apps/app/build/server/index.js:73:16
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at run (/app/node_modules/.pnpm/@react-router+serve@7.11.0_react-router@7.11.0_react-dom@19.2.3_react@19.2.3__react@19.2.3__typescript@5.9.3/node_modules/@react-router/serve/dist/cli.js:86:21)
+/app/apps/app:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  app@ start: `react-router-serve ./build/server/index.js --filter app`
+Exit status 1
+ ELIFECYCLE  Command failed with exit code 1.
+
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+
+
+Clerk - DEPRECATION WARNING: `@clerk/react-router/ssr.server` has been deprecated and will be removed in the next major version.
+
+Import from `@clerk/react-router/server` instead.
+
+Before:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/ssr.server';
+
+After:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/server';
+
+
+file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321
+      throw new Error(
+            ^
+Error: No address provided to ConvexReactClient.
+If trying to deploy to production, make sure to follow all the instructions found at https://docs.convex.dev/production/hosting/
+If running locally, make sure to run `convex dev` and ensure the .env.local file is populated.
+    at new ConvexReactClient (file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321:13)
+    at file:///app/apps/app/build/server/index.js:73:16
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at run (/app/node_modules/.pnpm/@react-router+serve@7.11.0_react-router@7.11.0_react-dom@19.2.3_react@19.2.3__react@19.2.3__typescript@5.9.3/node_modules/@react-router/serve/dist/cli.js:86:21)
+/app/apps/app:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  app@ start: `react-router-serve ./build/server/index.js --filter app`
+Exit status 1
+ ELIFECYCLE  Command failed with exit code 1.
+
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+
+
+Clerk - DEPRECATION WARNING: `@clerk/react-router/ssr.server` has been deprecated and will be removed in the next major version.
+
+Import from `@clerk/react-router/server` instead.
+
+Before:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/ssr.server';
+
+After:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/server';
+
+
+file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321
+      throw new Error(
+            ^
+Error: No address provided to ConvexReactClient.
+If trying to deploy to production, make sure to follow all the instructions found at https://docs.convex.dev/production/hosting/
+If running locally, make sure to run `convex dev` and ensure the .env.local file is populated.
+    at new ConvexReactClient (file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321:13)
+    at file:///app/apps/app/build/server/index.js:73:16
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at run (/app/node_modules/.pnpm/@react-router+serve@7.11.0_react-router@7.11.0_react-dom@19.2.3_react@19.2.3__react@19.2.3__typescript@5.9.3/node_modules/@react-router/serve/dist/cli.js:86:21)
+/app/apps/app:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  app@ start: `react-router-serve ./build/server/index.js --filter app`
+Exit status 1
+ ELIFECYCLE  Command failed with exit code 1.
+
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+Before:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/ssr.server';
+
+After:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/server';
+
+
+file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321
+      throw new Error(
+            ^
+Error: No address provided to ConvexReactClient.
+If trying to deploy to production, make sure to follow all the instructions found at https://docs.convex.dev/production/hosting/
+If running locally, make sure to run `convex dev` and ensure the .env.local file is populated.
+    at new ConvexReactClient (file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321:13)
+    at file:///app/apps/app/build/server/index.js:73:16
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at run (/app/node_modules/.pnpm/@react-router+serve@7.11.0_react-router@7.11.0_react-dom@19.2.3_react@19.2.3__react@19.2.3__typescript@5.9.3/node_modules/@react-router/serve/dist/cli.js:86:21)
+/app/apps/app:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  app@ start: `react-router-serve ./build/server/index.js --filter app`
+Exit status 1
+ ELIFECYCLE  Command failed with exit code 1.
+
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+
+
+Clerk - DEPRECATION WARNING: `@clerk/react-router/ssr.server` has been deprecated and will be removed in the next major version.
+
+Import from `@clerk/react-router/server` instead.
+
+Before:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/ssr.server';
+
+After:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/server';
+
+
+file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321
+      throw new Error(
+            ^
+Error: No address provided to ConvexReactClient.
+If trying to deploy to production, make sure to follow all the instructions found at https://docs.convex.dev/production/hosting/
+If running locally, make sure to run `convex dev` and ensure the .env.local file is populated.
+    at new ConvexReactClient (file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321:13)
+    at file:///app/apps/app/build/server/index.js:73:16
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at run (/app/node_modules/.pnpm/@react-router+serve@7.11.0_react-router@7.11.0_react-dom@19.2.3_react@19.2.3__react@19.2.3__typescript@5.9.3/node_modules/@react-router/serve/dist/cli.js:86:21)
+/app/apps/app:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  app@ start: `react-router-serve ./build/server/index.js --filter app`
+Exit status 1
+ ELIFECYCLE  Command failed with exit code 1.
+
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app
+
+
+Clerk - DEPRECATION WARNING: `@clerk/react-router/ssr.server` has been deprecated and will be removed in the next major version.
+
+Import from `@clerk/react-router/server` instead.
+
+Before:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/ssr.server';
+
+After:
+  import { getAuth, clerkMiddleware, rootAuthLoader } from '@clerk/react-router/server';
+
+
+file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321
+      throw new Error(
+            ^
+Error: No address provided to ConvexReactClient.
+If trying to deploy to production, make sure to follow all the instructions found at https://docs.convex.dev/production/hosting/
+If running locally, make sure to run `convex dev` and ensure the .env.local file is populated.
+    at new ConvexReactClient (file:///app/node_modules/.pnpm/convex@1.31.2_@clerk+clerk-react@5.59.2_react-dom@19.2.3_react@19.2.3__react@19.2.3__react@19.2.3/node_modules/convex/src/react/client.ts:321:13)
+    at file:///app/apps/app/build/server/index.js:73:16
+    at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+    at ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at run (/app/node_modules/.pnpm/@react-router+serve@7.11.0_react-router@7.11.0_react-dom@19.2.3_react@19.2.3__react@19.2.3__typescript@5.9.3/node_modules/@react-router/serve/dist/cli.js:86:21)
+/app/apps/app:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  app@ start: `react-router-serve ./build/server/index.js --filter app`
+Exit status 1
+ ELIFECYCLE  Command failed with exit code 1.
+
+> zen-monorepo@ start /app
+> pnpm --filter app start --filter app
+
+
+> app@ start /app/apps/app
+> react-router-serve ./build/server/index.js --filter app

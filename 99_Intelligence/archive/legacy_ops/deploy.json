@@ -1,0 +1,31 @@
+{
+    "name": "zen-test",
+    "repository": "https://github.com/cabyz/zen-test",
+    "base_directory": ".",
+    "deployment": {
+        "type": "cancel-on-build",
+        "preset": "node",
+        "framework": "react-router",
+        "branch": "master"
+    },
+    "build": {
+        "pack": "nixpacks",
+        "install_command": "pnpm install --no-frozen-lockfile --prod=false",
+        "command": "pnpm build --filter app",
+        "start_command": "pnpm start --filter app",
+        "output_dir": "apps/app/build"
+    },
+    "port": 3000,
+    "resource_uuid": "sskgg4o4wsswwwkswo0g4kc8",
+    "health_check_enabled": "false",
+    "env": {
+        "NODE_ENV": "production",
+        "NIXPACKS_NODE_VERSION": "20",
+        "NIXPACKS_PNPM_INSTALL_ARGS": "--no-frozen-lockfile",
+        "VITE_CONVEX_URL": "https://dummy.convex.cloud",
+        "VITE_CLERK_PUBLISHABLE_KEY": "pk_test_dummy",
+        "CONVEX_URL": "https://dummy.convex.cloud",
+        "CLERK_PUBLISHABLE_KEY": "pk_test_dummy",
+        "CACHE_BUSTER": "5"
+    }
+}

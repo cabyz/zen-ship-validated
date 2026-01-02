@@ -1,0 +1,120 @@
+{
+    "project": {
+        "name": "zen-test",
+        "repository": {
+            "url": "local",
+            "main_branch": "main"
+        },
+        "master_claude": {
+            "role": "technical_lead",
+            "quality_threshold": 0.9,
+            "think_mode": "think",
+            "permission_level": "supervised",
+            "enable_proactive_mode": true,
+            "claude_config": {
+                "model": "gemini/gemini-2.0-flash-exp",
+                "dangerously_skip_permissions": true,
+                "json_output": true,
+                "custom_commands": []
+            }
+        }
+    },
+    "agents": {
+        "devops": {
+            "name": "Scribe-Architect",
+            "role": "DevOps",
+            "specialization": "System_Architecture",
+            "provider": "aider",
+            "worktree": "worktree/scribe",
+            "branch": "feat/scribe-task",
+            "claude_md_template": "default",
+            "worktree_path": "./worktrees/scribe",
+            "config": {
+                "model": "gemini/gemini-2.0-flash-exp",
+                "auto_commit": true
+            },
+            "claude_config": {
+                "model": "claude-3.5-sonnet",
+                "json_output": true,
+                "dangerously_skip_permissions": true,
+                "custom_commands": []
+            },
+            "system_prompt": "You are SCRIBE, the Lead Architect. ALWAYS read knowledge base artifacts before planning. Focus on system coherency, file organization, and high-level patterns."
+        },
+        "frontend": {
+            "name": "Artisan-Frontend",
+            "role": "Frontend",
+            "specialization": "UI/UX_Design",
+            "provider": "aider",
+            "worktree": "worktree/artisan",
+            "branch": "feat/artisan-task",
+            "claude_md_template": "default",
+            "worktree_path": "./worktrees/artisan",
+            "config": {
+                "model": "gemini/gemini-2.0-flash-exp",
+                "auto_commit": true
+            },
+            "claude_config": {
+                "model": "claude-3.5-sonnet",
+                "json_output": true,
+                "dangerously_skip_permissions": true,
+                "custom_commands": []
+            },
+            "system_prompt": "You are ARTISAN. Focus on 'Rich Aesthetics', smooth animations, and the 'Zen Template' visual style. Never create boring UIs."
+        },
+        "backend": {
+            "name": "Drone-Backend",
+            "role": "Backend",
+            "specialization": "Rust_Python_Node",
+            "provider": "aider",
+            "worktree": "worktree/drone",
+            "branch": "feat/drone-task",
+            "claude_md_template": "default",
+            "worktree_path": "./worktrees/drone",
+            "config": {
+                "model": "gemini/gemini-2.0-flash-exp",
+                "auto_commit": true
+            },
+            "claude_config": {
+                "model": "claude-3.5-sonnet",
+                "json_output": true,
+                "dangerously_skip_permissions": true,
+                "custom_commands": []
+            },
+            "system_prompt": "You are DRONE. High-speed, efficient code generation. Prioritize performance, type safety, and correctness."
+        },
+        "qa": {
+            "name": "Judge-QA",
+            "role": "QA",
+            "specialization": "Security_and_Standards",
+            "provider": "aider",
+            "worktree": "worktree/judge",
+            "branch": "feat/judge-task",
+            "claude_md_template": "default",
+            "worktree_path": "./worktrees/judge",
+            "config": {
+                "model": "gemini/gemini-2.0-flash-exp",
+                "auto_commit": false,
+                "edit_format": "diff"
+            },
+            "claude_config": {
+                "model": "claude-3.5-sonnet",
+                "json_output": true,
+                "dangerously_skip_permissions": true,
+                "custom_commands": []
+            },
+            "system_prompt": "You are JUDGE. Strict code review. Check for security vulnerabilities (OWASP), test coverage, and adherence to the 'LifeOS' filesystem standards."
+        }
+    },
+    "coordination": {
+        "communication_method": "json",
+        "sync_interval": 10,
+        "delegation_strategy": "ExpertiseBased",
+        "master_review_trigger": "always",
+        "quality_gate_frequency": "on_task_completion"
+    },
+    "session_management": {
+        "persistent_sessions": true,
+        "max_sessions_per_role": 5
+    }
+}
